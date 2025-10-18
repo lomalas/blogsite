@@ -1,0 +1,5 @@
+/* Styles for the header in base.html */
+
+header h1 a {
+    color: red;  /* Makes header links red for visual emphasis */
+}

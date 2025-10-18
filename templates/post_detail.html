@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Displays the full content of a single post -->
+<div class="post-entry">
+  <h2>{{ post.title }}</h2>
+  <p><strong>Author:</strong> {{ post.author.username }}</p>
+  <p>{{ post.body }}</p>
+</div>
+{% endblock content %}
